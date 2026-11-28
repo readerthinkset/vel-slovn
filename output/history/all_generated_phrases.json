@@ -24688,7 +24688,28 @@
       "transliteration": "Spùsti čelúst, naj bò mìrna.",
       "category": "Directions",
       "generated_at": "2026-11-28T11:07:21.273320"
+    },
+    {
+      "english": "Keep going, you’ve got this.",
+      "slovenian": "Vztrajaj, zmoreš to.",
+      "transliteration": "Vztraj-a, zmoreš to",
+      "category": "Strength",
+      "generated_at": "2026-11-28T17:56:08.318989"
+    },
+    {
+      "english": "Say it confidently, even slowly.",
+      "slovenian": "Povej samozavestno, tudi počasi.",
+      "transliteration": "Povej samozavest-no, tudi po-ca-si",
+      "category": "Strength",
+      "generated_at": "2026-11-28T17:56:08.319000"
+    },
+    {
+      "english": "Take one breath, then speak.",
+      "slovenian": "Vzemi dih, potem spregovori.",
+      "transliteration": "Vzemi dih, potem spregovori",
+      "category": "Strength",
+      "generated_at": "2026-11-28T17:56:08.319002"
     }
   ],
-  "last_updated": "2026-11-28T11:07:21.273322"
+  "last_updated": "2026-11-28T17:56:08.319003"
 }
