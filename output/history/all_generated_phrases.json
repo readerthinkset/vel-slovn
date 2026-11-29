@@ -24730,7 +24730,28 @@
       "transliteration": "Vonj po česnu, oživi kuhinjo.",
       "category": "Food",
       "generated_at": "2026-11-29T02:47:37.064226"
+    },
+    {
+      "english": "Mom makes everything feel okay.",
+      "slovenian": "Mama poskrbi, da je vse v redu.",
+      "transliteration": "Ma-ma pos-kŕ-bi, da je vse v re-du.",
+      "category": "Family Terms",
+      "generated_at": "2026-11-29T11:14:41.473254"
+    },
+    {
+      "english": "Dad fixes problems without making a fuss.",
+      "slovenian": "Ati popravi težave, brez težkih besed.",
+      "transliteration": "A-ti po-prá-vi te-žá-ve, brez te-ž-kih bes-d.",
+      "category": "Family Terms",
+      "generated_at": "2026-11-29T11:14:41.473270"
+    },
+    {
+      "english": "My sister cheers me up fast.",
+      "slovenian": "Sestra me hitro spravi v dobro voljo.",
+      "transliteration": "Se-stra me hi-tro sprá-vi v dob-ro vó-ljo.",
+      "category": "Family Terms",
+      "generated_at": "2026-11-29T11:14:41.473272"
     }
   ],
-  "last_updated": "2026-11-29T02:47:37.064228"
+  "last_updated": "2026-11-29T11:14:41.473274"
 }
