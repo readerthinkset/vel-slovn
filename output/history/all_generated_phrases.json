@@ -24709,7 +24709,28 @@
       "transliteration": "Vzemi dih, potem spregovori",
       "category": "Strength",
       "generated_at": "2026-11-28T17:56:08.319002"
+    },
+    {
+      "english": "Warm bread, butter melts right in.",
+      "slovenian": "Topel kruh, maslo se stopi.",
+      "transliteration": "Tópel kruh, maslo se stopi.",
+      "category": "Food",
+      "generated_at": "2026-11-29T02:47:37.064210"
+    },
+    {
+      "english": "Sweet honey, on fresh toast today.",
+      "slovenian": "Sladek med, danes na svežem tostu.",
+      "transliteration": "Sladek med, danes na svežem tostu.",
+      "category": "Food",
+      "generated_at": "2026-11-29T02:47:37.064224"
+    },
+    {
+      "english": "Garlic aroma, makes the kitchen feel alive.",
+      "slovenian": "Vonj po česnu, oživi kuhinjo.",
+      "transliteration": "Vonj po česnu, oživi kuhinjo.",
+      "category": "Food",
+      "generated_at": "2026-11-29T02:47:37.064226"
     }
   ],
-  "last_updated": "2026-11-28T17:56:08.319003"
+  "last_updated": "2026-11-29T02:47:37.064228"
 }
