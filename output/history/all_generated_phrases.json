@@ -24793,7 +24793,28 @@
       "transliteration": "Mis-lim, da sem si zlo-mil ro-ko.",
       "category": "Emergency",
       "generated_at": "2026-11-30T03:08:33.143736"
+    },
+    {
+      "english": "Drink water, and feel refreshed now.",
+      "slovenian": "Pij vodo, in se zdaj osvežiš.",
+      "transliteration": "Pij vodo, in se zdaj osvežiš.",
+      "category": "Health",
+      "generated_at": "2026-11-30T12:43:23.854286"
+    },
+    {
+      "english": "Eat slowly, and notice how you feel.",
+      "slovenian": "Jej počasi, in opazuj, kako se počutiš.",
+      "transliteration": "Jej počasi, in opazuj, kako se počutiš.",
+      "category": "Health",
+      "generated_at": "2026-11-30T12:43:23.854299"
+    },
+    {
+      "english": "Take a deep breath, then let go.",
+      "slovenian": "Vdihni globoko, potem spusti.",
+      "transliteration": "Vdihni globoko, potem spusti.",
+      "category": "Health",
+      "generated_at": "2026-11-30T12:43:23.854300"
     }
   ],
-  "last_updated": "2026-11-30T03:08:33.143738"
+  "last_updated": "2026-11-30T12:43:23.854301"
 }
