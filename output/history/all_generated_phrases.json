@@ -24772,7 +24772,28 @@
       "transliteration": "Odločimo se, kaj je danes najpomembnejše.",
       "category": "Work",
       "generated_at": "2026-11-29T18:29:01.909446"
+    },
+    {
+      "english": "Call an ambulance, I’m bleeding a lot.",
+      "slovenian": "Pokličite rešilca, močno krvavim.",
+      "transliteration": "Pok-li-chi-te re-sil-ca, močno krva-vim.",
+      "category": "Emergency",
+      "generated_at": "2026-11-30T03:08:33.143722"
+    },
+    {
+      "english": "Please help, I’ve been hit hard.",
+      "slovenian": "Prosim, pomagajte, močno so me udarili.",
+      "transliteration": "Pro-sim, po-ma-ga-jte, močno so me u-da-ri-li.",
+      "category": "Emergency",
+      "generated_at": "2026-11-30T03:08:33.143734"
+    },
+    {
+      "english": "I think I broke my arm, please.",
+      "slovenian": "Mislim, da sem si zlomil roko.",
+      "transliteration": "Mis-lim, da sem si zlo-mil ro-ko.",
+      "category": "Emergency",
+      "generated_at": "2026-11-30T03:08:33.143736"
     }
   ],
-  "last_updated": "2026-11-29T18:29:01.909448"
+  "last_updated": "2026-11-30T03:08:33.143738"
 }
