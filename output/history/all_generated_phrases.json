@@ -24835,7 +24835,28 @@
       "transliteration": "Bo-di is-kren, tu-di ko je ne-rod-no",
       "category": "Courage",
       "generated_at": "2026-11-30T23:05:51.899152"
+    },
+    {
+      "english": "Hello, nice to meet you.",
+      "slovenian": "Pozdravljeni, lepo vas je spoznati.",
+      "transliteration": "Pozdravljeni, lepo vas je spoznati.",
+      "category": "Relationships",
+      "generated_at": "2026-12-01T10:23:55.580323"
+    },
+    {
+      "english": "Thank you very much.",
+      "slovenian": "Najlepša hvala.",
+      "transliteration": "Najlepša hvala.",
+      "category": "Relationships",
+      "generated_at": "2026-12-01T10:23:55.580337"
+    },
+    {
+      "english": "Good morning, have a great day.",
+      "slovenian": "Dobro jutro, lep dan vam želim.",
+      "transliteration": "Dobro jutro, lep dan vam želim.",
+      "category": "Relationships",
+      "generated_at": "2026-12-01T10:23:55.580339"
     }
   ],
-  "last_updated": "2026-11-30T23:05:51.899154"
+  "last_updated": "2026-12-01T10:23:55.580341"
 }
