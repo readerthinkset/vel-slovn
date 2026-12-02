@@ -24877,7 +24877,28 @@
       "transliteration": "Naj-prej po-slu-šaj, po-tem po-sku-si go-vo-ri-ti.",
       "category": "Motivation",
       "generated_at": "2026-12-01T20:09:20.592706"
+    },
+    {
+      "english": "It’s raining, but not for long.",
+      "slovenian": "Dežuje, a ne dolgo.",
+      "transliteration": "Dejuzhuje, a ne dolgo.",
+      "category": "Weather",
+      "generated_at": "2026-12-02T07:31:58.657092"
+    },
+    {
+      "english": "The clouds are breaking up now.",
+      "slovenian": "Oblaki se zdaj trgajo.",
+      "transliteration": "Oblaki se zdaj trgajo.",
+      "category": "Weather",
+      "generated_at": "2026-12-02T07:31:58.657108"
+    },
+    {
+      "english": "The sun is out again today.",
+      "slovenian": "Danes je spet posijalo.",
+      "transliteration": "Danes je spet posijalo.",
+      "category": "Weather",
+      "generated_at": "2026-12-02T07:31:58.657110"
     }
   ],
-  "last_updated": "2026-12-01T20:09:20.592708"
+  "last_updated": "2026-12-02T07:31:58.657113"
 }
