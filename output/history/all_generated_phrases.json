@@ -24898,7 +24898,28 @@
       "transliteration": "Danes je spet posijalo.",
       "category": "Weather",
       "generated_at": "2026-12-02T07:31:58.657110"
+    },
+    {
+      "english": "How much is it, please?",
+      "slovenian": "Koliko stane, prosim?",
+      "transliteration": "Kóliko stane, prosim?",
+      "category": "Shopping",
+      "generated_at": "2026-12-02T17:15:02.839894"
+    },
+    {
+      "english": "Do you have it in black?",
+      "slovenian": "Imate to v črni barvi?",
+      "transliteration": "Imate to v čŕni barvi?",
+      "category": "Shopping",
+      "generated_at": "2026-12-02T17:15:02.839906"
+    },
+    {
+      "english": "Can I pay by card here?",
+      "slovenian": "Lahko plačam s kartico tukaj?",
+      "transliteration": "Lahko plačam s kartico tukaj?",
+      "category": "Shopping",
+      "generated_at": "2026-12-02T17:15:02.839908"
     }
   ],
-  "last_updated": "2026-12-02T07:31:58.657113"
+  "last_updated": "2026-12-02T17:15:02.839911"
 }
