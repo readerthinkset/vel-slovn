@@ -24961,7 +24961,28 @@
       "transliteration": "Uživajte v dobri hrani, in veliko smeha.",
       "category": "Holidays",
       "generated_at": "2026-12-03T12:15:57.709952"
+    },
+    {
+      "english": "Great work, that was really smooth.",
+      "slovenian": "Super, tole je bilo res gladko.",
+      "transliteration": "Su-per, to-le je bi-lo res glad-ko",
+      "category": "Success",
+      "generated_at": "2026-12-03T21:21:28.232940"
+    },
+    {
+      "english": "Nice try, you're getting closer now.",
+      "slovenian": "Dobro poskus, vedno bližje si.",
+      "transliteration": "Dob-ro po-skus, ved-no bi-ližje si",
+      "category": "Success",
+      "generated_at": "2026-12-03T21:21:28.232952"
+    },
+    {
+      "english": "Yes, keep that pace, well done.",
+      "slovenian": "Ja, drži ta tempo, bravo.",
+      "transliteration": "Ja, dr-ži ta te-mpo, bra-vo",
+      "category": "Success",
+      "generated_at": "2026-12-03T21:21:28.232955"
     }
   ],
-  "last_updated": "2026-12-03T12:15:57.709954"
+  "last_updated": "2026-12-03T21:21:28.232957"
 }
