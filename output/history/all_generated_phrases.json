@@ -24919,7 +24919,28 @@
       "transliteration": "Lahko plačam s kartico tukaj?",
       "category": "Shopping",
       "generated_at": "2026-12-02T17:15:02.839908"
+    },
+    {
+      "english": "Let’s learn one new word today.",
+      "slovenian": "Naučiva se eno novo besedo danes.",
+      "transliteration": "Naučiva se eno novo besedo danes",
+      "category": "Education",
+      "generated_at": "2026-12-03T01:18:59.089445"
+    },
+    {
+      "english": "Try saying it slowly, then faster.",
+      "slovenian": "Poskusi izgovoriti počasi, potem hitreje.",
+      "transliteration": "Poskusi izgovoriti počasi, potem hitreje",
+      "category": "Education",
+      "generated_at": "2026-12-03T01:18:59.089459"
+    },
+    {
+      "english": "Repeat after me, it will click.",
+      "slovenian": "Ponovi za mano, kmalu bo jasno.",
+      "transliteration": "Ponovi za mano, kmalu bo jasno",
+      "category": "Education",
+      "generated_at": "2026-12-03T01:18:59.089461"
     }
   ],
-  "last_updated": "2026-12-02T17:15:02.839911"
+  "last_updated": "2026-12-03T01:18:59.089463"
 }
