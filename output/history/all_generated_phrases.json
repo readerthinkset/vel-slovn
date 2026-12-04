@@ -24982,7 +24982,28 @@
       "transliteration": "Ja, dr-ži ta te-mpo, bra-vo",
       "category": "Success",
       "generated_at": "2026-12-03T21:21:28.232955"
+    },
+    {
+      "english": "How long will the food take?",
+      "slovenian": "Kako dolgo bo trajala hrana?",
+      "transliteration": "Kako dolgo bo trajala hrana?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-04T03:44:47.925153"
+    },
+    {
+      "english": "Do you have mild options?",
+      "slovenian": "Imate kaj milega?",
+      "transliteration": "Imate kaj milega?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-04T03:44:47.925169"
+    },
+    {
+      "english": "I’d like something light, please.",
+      "slovenian": "Želim nekaj lažjega, prosim.",
+      "transliteration": "Zelim nekaj lazjega, prosim.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-04T03:44:47.925170"
     }
   ],
-  "last_updated": "2026-12-03T21:21:28.232957"
+  "last_updated": "2026-12-04T03:44:47.925173"
 }
