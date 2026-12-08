@@ -25276,7 +25276,28 @@
       "transliteration": "Sprosti se, odgovori pridejo, ko so pripravljeni.",
       "category": "Patience",
       "generated_at": "2026-12-08T13:48:58.881480"
+    },
+    {
+      "english": "Speak gently, and don’t worry.",
+      "slovenian": "Govori nežno, brez skrbi.",
+      "transliteration": "Govori nežno, brez skrbi.",
+      "category": "Confidence",
+      "generated_at": "2026-12-08T21:43:38.308390"
+    },
+    {
+      "english": "Take your time, then answer.",
+      "slovenian": "Vzameš si čas, potem odgovoriš.",
+      "transliteration": "Vzameš si čas, potem odgovoriš.",
+      "category": "Confidence",
+      "generated_at": "2026-12-08T21:43:38.308407"
+    },
+    {
+      "english": "It’s okay to make mistakes.",
+      "slovenian": "Napake so čisto v redu.",
+      "transliteration": "Napake so čisto v redu.",
+      "category": "Confidence",
+      "generated_at": "2026-12-08T21:43:38.308408"
     }
   ],
-  "last_updated": "2026-12-08T13:48:58.881482"
+  "last_updated": "2026-12-08T21:43:38.308410"
 }
