@@ -25297,7 +25297,28 @@
       "transliteration": "Napake so čisto v redu.",
       "category": "Confidence",
       "generated_at": "2026-12-08T21:43:38.308408"
+    },
+    {
+      "english": "Mom gives hugs before I ask.",
+      "slovenian": "Mama me objame, preden sploh vprašam.",
+      "transliteration": "MAma me objame, preden sploh vprašam",
+      "category": "Family Terms",
+      "generated_at": "2026-12-09T06:24:19.891181"
+    },
+    {
+      "english": "Dad always knows what I need.",
+      "slovenian": "Ati vedno ve, kaj potrebujem.",
+      "transliteration": "Ati vedno ve, kaj potrebujem",
+      "category": "Family Terms",
+      "generated_at": "2026-12-09T06:24:19.891197"
+    },
+    {
+      "english": "Sister shares her snacks with me.",
+      "slovenian": "Sestra mi deli svoje prigrizke.",
+      "transliteration": "Sestra mi deli svoje prigrizke",
+      "category": "Family Terms",
+      "generated_at": "2026-12-09T06:24:19.891198"
     }
   ],
-  "last_updated": "2026-12-08T21:43:38.308410"
+  "last_updated": "2026-12-09T06:24:19.891200"
 }
