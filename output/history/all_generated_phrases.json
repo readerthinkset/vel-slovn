@@ -25360,7 +25360,28 @@
       "transliteration": "Seznani slušalke, da dela.",
       "category": "Technology",
       "generated_at": "2026-12-10T00:33:38.894904"
+    },
+    {
+      "english": "This sweater, feels wonderfully soft.",
+      "slovenian": "Ta pulover se čudovito prilega.",
+      "transliteration": "Ta pulover se chudovito prilega.",
+      "category": "Clothes",
+      "generated_at": "2026-12-10T10:09:51.337693"
+    },
+    {
+      "english": "My T-shirt, dries quickly.",
+      "slovenian": "Moj majica hitro se posuši.",
+      "transliteration": "Moj majica hitro se posuši.",
+      "category": "Clothes",
+      "generated_at": "2026-12-10T10:09:51.337706"
+    },
+    {
+      "english": "Her coat, smells like fresh laundry.",
+      "slovenian": "Njen plašč diši po svežem perilu.",
+      "transliteration": "Njen p lašč diši po svežem perilu.",
+      "category": "Clothes",
+      "generated_at": "2026-12-10T10:09:51.337707"
     }
   ],
-  "last_updated": "2026-12-10T00:33:38.894907"
+  "last_updated": "2026-12-10T10:09:51.337709"
 }
