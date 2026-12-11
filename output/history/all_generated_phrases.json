@@ -25444,7 +25444,28 @@
       "transliteration": "Odhodimo, ko se umiri.",
       "category": "Time",
       "generated_at": "2026-12-11T11:28:00.744235"
+    },
+    {
+      "english": "Thank you, I really needed this.",
+      "slovenian": "Hvala, res sem to potreboval",
+      "transliteration": "Hvala, res sem to potreboval/a.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T18:53:09.599243"
+    },
+    {
+      "english": "Your words helped me feel better.",
+      "slovenian": "Tvoje besede so me potolažile.",
+      "transliteration": "Tvoje besede so me potolažile.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T18:53:09.599258"
+    },
+    {
+      "english": "Thanks for being so patient with me.",
+      "slovenian": "Hvala, ker si bil",
+      "transliteration": "Hvala, ker si bil/a tako potrpežljiv/a.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-11T18:53:09.599260"
     }
   ],
-  "last_updated": "2026-12-11T11:28:00.744237"
+  "last_updated": "2026-12-11T18:53:09.599263"
 }
