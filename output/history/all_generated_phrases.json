@@ -25402,7 +25402,28 @@
       "transliteration": "Hvaležen sem za tvojo iskreno podporo.",
       "category": "Friendship",
       "generated_at": "2026-12-10T17:29:36.903164"
+    },
+    {
+      "english": "Where can I catch the bus?",
+      "slovenian": "Kje lahko ujamem avtobus?",
+      "transliteration": "Kje lahko ujamem avtobus?",
+      "category": "Travel",
+      "generated_at": "2026-12-11T03:01:11.420644"
+    },
+    {
+      "english": "How do I get to the center?",
+      "slovenian": "Kako pridem do središča?",
+      "transliteration": "Kako pridem do središča?",
+      "category": "Travel",
+      "generated_at": "2026-12-11T03:01:11.420657"
+    },
+    {
+      "english": "Could you help me with this ticket?",
+      "slovenian": "Mi lahko pomagate s to karto?",
+      "transliteration": "Mi lahko pomagate s to karto?",
+      "category": "Travel",
+      "generated_at": "2026-12-11T03:01:11.420659"
     }
   ],
-  "last_updated": "2026-12-10T17:29:36.903166"
+  "last_updated": "2026-12-11T03:01:11.420661"
 }
