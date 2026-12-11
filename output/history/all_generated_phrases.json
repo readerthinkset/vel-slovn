@@ -25423,7 +25423,28 @@
       "transliteration": "Mi lahko pomagate s to karto?",
       "category": "Travel",
       "generated_at": "2026-12-11T03:01:11.420659"
+    },
+    {
+      "english": "Let’s do it later today, okay?",
+      "slovenian": "Naredimo to pozneje danes, prav?",
+      "transliteration": "Naredimo to pozneje danes, prav?",
+      "category": "Time",
+      "generated_at": "2026-12-11T11:28:00.744217"
+    },
+    {
+      "english": "I’ll call you after lunch, promise.",
+      "slovenian": "Pokličem te po kosilu, obljubim.",
+      "transliteration": "Pokličem te po kosilu, obljubim.",
+      "category": "Time",
+      "generated_at": "2026-12-11T11:28:00.744234"
+    },
+    {
+      "english": "We can leave once it calms down.",
+      "slovenian": "Odhodimo, ko se umiri.",
+      "transliteration": "Odhodimo, ko se umiri.",
+      "category": "Time",
+      "generated_at": "2026-12-11T11:28:00.744235"
     }
   ],
-  "last_updated": "2026-12-11T03:01:11.420661"
+  "last_updated": "2026-12-11T11:28:00.744237"
 }
