@@ -25465,7 +25465,28 @@
       "transliteration": "Hvala, ker si bil/a tako potrpežljiv/a.",
       "category": "Gratitude",
       "generated_at": "2026-12-11T18:53:09.599260"
+    },
+    {
+      "english": "The sky is getting darker, fast.",
+      "slovenian": "Nebo se hitro temni.",
+      "transliteration": "NE-bo se hI-tro TEM-ni.",
+      "category": "Weather",
+      "generated_at": "2026-12-12T03:01:17.781028"
+    },
+    {
+      "english": "I feel a drop before it starts.",
+      "slovenian": "Čutim kapljo, še preden začne.",
+      "transliteration": "ČU-tim ka-pljo, ŠE pre-deN za-če-ne.",
+      "category": "Weather",
+      "generated_at": "2026-12-12T03:01:17.781042"
+    },
+    {
+      "english": "The rain stops, and everything smells fresh.",
+      "slovenian": "Dež se ustavi, vse diši sveže.",
+      "transliteration": "DEŽ se us-ta-vi, VSE di-ši SVE-že.",
+      "category": "Weather",
+      "generated_at": "2026-12-12T03:01:17.781044"
     }
   ],
-  "last_updated": "2026-12-11T18:53:09.599263"
+  "last_updated": "2026-12-12T03:01:17.781046"
 }
