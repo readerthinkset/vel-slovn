@@ -25528,7 +25528,28 @@
       "transliteration": "Bodi pogumen, izgovori še enkrat.",
       "category": "Strength",
       "generated_at": "2026-12-12T17:31:49.179526"
+    },
+    {
+      "english": "I need one more key, please.",
+      "slovenian": "Potrebujem še en ključ, prosim.",
+      "transliteration": "Potrehbujem še en klyuch, prosim.",
+      "category": "Numbers",
+      "generated_at": "2026-12-13T01:47:01.158867"
+    },
+    {
+      "english": "Can I have two tickets, please?",
+      "slovenian": "Lahko dobim dve vstopnici, prosim?",
+      "transliteration": "Lahko dobim dve vstòpníci, prosim?",
+      "category": "Numbers",
+      "generated_at": "2026-12-13T01:47:01.158885"
+    },
+    {
+      "english": "We bought three fresh rolls today.",
+      "slovenian": "Danes smo kupili tri sveže žemlje.",
+      "transliteration": "Danes smo kupili tri sveže žemlje.",
+      "category": "Numbers",
+      "generated_at": "2026-12-13T01:47:01.158886"
     }
   ],
-  "last_updated": "2026-12-12T17:31:49.179527"
+  "last_updated": "2026-12-13T01:47:01.158888"
 }
