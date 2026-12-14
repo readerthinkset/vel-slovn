@@ -25612,7 +25612,28 @@
       "transliteration": "Poskrbel bom za logistiko.",
       "category": "Work",
       "generated_at": "2026-12-14T01:33:17.240397"
+    },
+    {
+      "english": "Hi, great to meet you today.",
+      "slovenian": "Živjo, danes me veseli, da se spoznava.",
+      "transliteration": "Zhiv-yo, danes me vesel-ee, da se spoz-nah-va.",
+      "category": "Greetings",
+      "generated_at": "2026-12-14T09:51:23.614987"
+    },
+    {
+      "english": "Hello! How’s your day treating you?",
+      "slovenian": "Pozdravljeni! Kako ti danes gre?",
+      "transliteration": "Pozdrav-leny-ee! Ka-ko tee da-nes gre?",
+      "category": "Greetings",
+      "generated_at": "2026-12-14T09:51:23.615002"
+    },
+    {
+      "english": "Good to see you again, today.",
+      "slovenian": "Prav lepo te je spet videti danes.",
+      "transliteration": "Prah-v lepo te je spet vee-de-ti da-nes.",
+      "category": "Greetings",
+      "generated_at": "2026-12-14T09:51:23.615008"
     }
   ],
-  "last_updated": "2026-12-14T01:33:17.240398"
+  "last_updated": "2026-12-14T09:51:23.615009"
 }
