@@ -25633,7 +25633,28 @@
       "transliteration": "Prah-v lepo te je spet vee-de-ti da-nes.",
       "category": "Greetings",
       "generated_at": "2026-12-14T09:51:23.615008"
+    },
+    {
+      "english": "The slow turtle, heads for water.",
+      "slovenian": "Počasa želvica, gre proti vodi.",
+      "transliteration": "Pochasa želvica, gre proti vodi.",
+      "category": "Animals",
+      "generated_at": "2026-12-14T18:13:00.571853"
+    },
+    {
+      "english": "A bold rooster, crows at dawn.",
+      "slovenian": "Pogumen petelin, zapoje ob zori.",
+      "transliteration": "Pogumen petelin, zapoje ob zori.",
+      "category": "Animals",
+      "generated_at": "2026-12-14T18:13:00.571871"
+    },
+    {
+      "english": "The sparrow hops, pecking crumbs nearby.",
+      "slovenian": "Vrabec poskakuje, kljuva drobtine blizu.",
+      "transliteration": "Vrabec poskakuje, kljuva drobtine blizu.",
+      "category": "Animals",
+      "generated_at": "2026-12-14T18:13:00.571873"
     }
   ],
-  "last_updated": "2026-12-14T09:51:23.615009"
+  "last_updated": "2026-12-14T18:13:00.571874"
 }
