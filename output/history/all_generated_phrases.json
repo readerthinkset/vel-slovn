@@ -25591,7 +25591,28 @@
       "transliteration": "Tukaj zdaj se počutim varno in lahkotno.",
       "category": "Happiness",
       "generated_at": "2026-12-13T16:52:31.070916"
+    },
+    {
+      "english": "Thanks for jumping on this.",
+      "slovenian": "Hvala, ker ste se vključili takoj.",
+      "transliteration": "Hvala, ker ste se vključili takoj.",
+      "category": "Work",
+      "generated_at": "2026-12-14T01:33:17.240379"
+    },
+    {
+      "english": "Let’s make a plan for tomorrow.",
+      "slovenian": "Naredimo načrt za jutri.",
+      "transliteration": "Naredimo načrt za jutri.",
+      "category": "Work",
+      "generated_at": "2026-12-14T01:33:17.240395"
+    },
+    {
+      "english": "I’ll take care of the logistics.",
+      "slovenian": "Poskrbel bom za logistiko.",
+      "transliteration": "Poskrbel bom za logistiko.",
+      "category": "Work",
+      "generated_at": "2026-12-14T01:33:17.240397"
     }
   ],
-  "last_updated": "2026-12-13T16:52:31.070917"
+  "last_updated": "2026-12-14T01:33:17.240398"
 }
