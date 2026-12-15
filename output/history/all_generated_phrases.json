@@ -25654,7 +25654,28 @@
       "transliteration": "Vrabec poskakuje, kljuva drobtine blizu.",
       "category": "Animals",
       "generated_at": "2026-12-14T18:13:00.571873"
+    },
+    {
+      "english": "I’m really sorry for what I did.",
+      "slovenian": "Resnično mi je žal za to.",
+      "transliteration": "Resničnó mi je žal za to.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T07:18:32.025108"
+    },
+    {
+      "english": "Please forgive me, I got it wrong.",
+      "slovenian": "Prosim, oprosti mi, zmotil sem se.",
+      "transliteration": "Prosim, oprosti mi, zmotil sem se.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T07:18:32.025126"
+    },
+    {
+      "english": "I didn’t mean to upset you.",
+      "slovenian": "Nisem hotel, da te vznemirim.",
+      "transliteration": "Nisem hótel, da te vznémim.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-15T07:18:32.025128"
     }
   ],
-  "last_updated": "2026-12-14T18:13:00.571874"
+  "last_updated": "2026-12-15T07:18:32.025131"
 }
