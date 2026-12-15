@@ -25675,7 +25675,28 @@
       "transliteration": "Nisem hótel, da te vznémim.",
       "category": "Forgiveness",
       "generated_at": "2026-12-15T07:18:32.025128"
+    },
+    {
+      "english": "I get my phone and check messages.",
+      "slovenian": "Vzamem telefon, preverim sporočila.",
+      "transliteration": "Vzamem telefon, preverim sporocila.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-15T15:56:39.632291"
+    },
+    {
+      "english": "I step into the kitchen for coffee.",
+      "slovenian": "Stopim v kuhinjo, skuham kavo.",
+      "transliteration": "Stopim v kuhinjo, skuham kavo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-15T15:56:39.632305"
+    },
+    {
+      "english": "I eat something small before heading out.",
+      "slovenian": "Pojem nekaj malega, preden grem.",
+      "transliteration": "Poem nekaj malega, preden grem.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-15T15:56:39.632307"
     }
   ],
-  "last_updated": "2026-12-15T07:18:32.025131"
+  "last_updated": "2026-12-15T15:56:39.632309"
 }
