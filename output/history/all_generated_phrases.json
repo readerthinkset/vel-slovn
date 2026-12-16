@@ -25738,7 +25738,28 @@
       "transliteration": "Ne boj se nerodnih trenutkov, nadaljuj.",
       "category": "Wisdom",
       "generated_at": "2026-12-16T04:39:42.986655"
+    },
+    {
+      "english": "How long will it take to deliver?",
+      "slovenian": "Kako dolgo traja dostava?",
+      "transliteration": "Kako dolgo traja dostava?",
+      "category": "Shopping",
+      "generated_at": "2026-12-16T09:43:24.345917"
+    },
+    {
+      "english": "Do you have it in a size?",
+      "slovenian": "Imate to v moji številki?",
+      "transliteration": "Imate to v moji številki?",
+      "category": "Shopping",
+      "generated_at": "2026-12-16T09:43:24.345931"
+    },
+    {
+      "english": "Is there a sale on today?",
+      "slovenian": "Je danes kakšna akcija?",
+      "transliteration": "Je danes kakšna akcija?",
+      "category": "Shopping",
+      "generated_at": "2026-12-16T09:43:24.345932"
     }
   ],
-  "last_updated": "2026-12-16T04:39:42.986657"
+  "last_updated": "2026-12-16T09:43:24.345934"
 }
