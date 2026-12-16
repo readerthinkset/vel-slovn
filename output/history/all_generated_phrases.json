@@ -25780,7 +25780,28 @@
       "transliteration": "Všeč mi je, kako lahko govoriva.",
       "category": "Relationships",
       "generated_at": "2026-12-16T13:51:13.214720"
+    },
+    {
+      "english": "Touch your nose, just for a second.",
+      "slovenian": "Pomaži si nos, samo za sekundo.",
+      "transliteration": "Pomáži si nos, samo za sekundo.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-16T19:47:01.184255"
+    },
+    {
+      "english": "I can feel it in my throat.",
+      "slovenian": "V grlu to čutim kar jasno.",
+      "transliteration": "V grlu to čutim kar jasno.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-16T19:47:01.184269"
+    },
+    {
+      "english": "My lips feel dry today.",
+      "slovenian": "Moje ustnice so danes suhe.",
+      "transliteration": "Moje ustnice so danes suhe.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-16T19:47:01.184271"
     }
   ],
-  "last_updated": "2026-12-16T13:51:13.214722"
+  "last_updated": "2026-12-16T19:47:01.184273"
 }
