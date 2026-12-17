@@ -25843,7 +25843,28 @@
       "transliteration": "Ostáni miren, odgóvori pridejo právočasno",
       "category": "Patience",
       "generated_at": "2026-12-17T09:02:58.476660"
+    },
+    {
+      "english": "Do you have a lunch menu today?",
+      "slovenian": "Imate danes kosilni jedilnik?",
+      "transliteration": "Imate danes kosilni jedilnik?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-17T16:15:26.137705"
+    },
+    {
+      "english": "How fresh are the ingredients today?",
+      "slovenian": "Kako sveže so danes sestavine?",
+      "transliteration": "Kako sveže so danes sestavine?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-17T16:15:26.137719"
+    },
+    {
+      "english": "Can we get tap water, please?",
+      "slovenian": "Lahko dobimo vodo iz pipe?",
+      "transliteration": "Lahko dobimo vodo iz pipe?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-17T16:15:26.137721"
     }
   ],
-  "last_updated": "2026-12-17T09:02:58.476662"
+  "last_updated": "2026-12-17T16:15:26.137723"
 }
