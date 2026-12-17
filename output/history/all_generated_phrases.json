@@ -25801,7 +25801,28 @@
       "transliteration": "Moje ustnice so danes suhe.",
       "category": "Body Parts",
       "generated_at": "2026-12-16T19:47:01.184271"
+    },
+    {
+      "english": "Help me order food, without panic.",
+      "slovenian": "Pomagaj mi naročiti hrano, brez panike.",
+      "transliteration": "Pomagaj mi naročiti hrano, brez panike.",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T02:02:49.638676"
+    },
+    {
+      "english": "I want to speak softly and clearly.",
+      "slovenian": "Želim govoriti tiho in jasno.",
+      "transliteration": "Želim govoriti tiho in jasno.",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T02:02:49.638692"
+    },
+    {
+      "english": "I’m learning to ask for directions.",
+      "slovenian": "Učim se vprašati za pot.",
+      "transliteration": "Učim se vprašati za pot.",
+      "category": "Purpose",
+      "generated_at": "2026-12-17T02:02:49.638694"
     }
   ],
-  "last_updated": "2026-12-16T19:47:01.184273"
+  "last_updated": "2026-12-17T02:02:49.638696"
 }
