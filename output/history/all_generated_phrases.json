@@ -25822,7 +25822,28 @@
       "transliteration": "Učim se vprašati za pot.",
       "category": "Purpose",
       "generated_at": "2026-12-17T02:02:49.638694"
+    },
+    {
+      "english": "Keep going, even if it takes longer.",
+      "slovenian": "Vztrajaj, tudi če traja dlje.",
+      "transliteration": "Vztráyaj, tudi če tráya dlje",
+      "category": "Patience",
+      "generated_at": "2026-12-17T09:02:58.476647"
+    },
+    {
+      "english": "Take breaks, let your mind rest.",
+      "slovenian": "Vzemite si premore, naj počiva um.",
+      "transliteration": "Vzemite si prémore, naj počíva um",
+      "category": "Patience",
+      "generated_at": "2026-12-17T09:02:58.476658"
+    },
+    {
+      "english": "Stay calm, answers come in time.",
+      "slovenian": "Ostani miren, odgovori pridejo pravočasno.",
+      "transliteration": "Ostáni miren, odgóvori pridejo právočasno",
+      "category": "Patience",
+      "generated_at": "2026-12-17T09:02:58.476660"
     }
   ],
-  "last_updated": "2026-12-17T02:02:49.638696"
+  "last_updated": "2026-12-17T09:02:58.476662"
 }
