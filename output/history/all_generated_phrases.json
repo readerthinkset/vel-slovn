@@ -25906,7 +25906,28 @@
       "transliteration": "Tudi ko si utrujen, ne ustavi",
       "category": "Perseverance",
       "generated_at": "2026-12-18T08:59:53.561920"
+    },
+    {
+      "english": "Go slow, take your time, please.",
+      "slovenian": "Pojasi, vzemi si čas, prosim.",
+      "transliteration": "Poyasi, vzemi si čas, pro-sim",
+      "category": "Directions",
+      "generated_at": "2026-12-18T16:03:39.862049"
+    },
+    {
+      "english": "Straighten up, relax your face.",
+      "slovenian": "Poravnaj hrbet, sprosti obraz.",
+      "transliteration": "Poravnai hrbet, sprosti obraz",
+      "category": "Directions",
+      "generated_at": "2026-12-18T16:03:39.862066"
+    },
+    {
+      "english": "Rest your tongue, then begin.",
+      "slovenian": "Sprosti jezik, potem začni.",
+      "transliteration": "Sprosti yazik, potem zachni",
+      "category": "Directions",
+      "generated_at": "2026-12-18T16:03:39.862068"
     }
   ],
-  "last_updated": "2026-12-18T08:59:53.561922"
+  "last_updated": "2026-12-18T16:03:39.862069"
 }
