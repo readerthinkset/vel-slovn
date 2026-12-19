@@ -25927,7 +25927,28 @@
       "transliteration": "Sprosti yazik, potem zachni",
       "category": "Directions",
       "generated_at": "2026-12-18T16:03:39.862068"
+    },
+    {
+      "english": "Can you install this software, please?",
+      "slovenian": "Ali lahko namestiš to programsko opremo?",
+      "transliteration": "Ali lahko namestiš to programsko opremo?",
+      "category": "Technology",
+      "generated_at": "2026-12-19T01:00:40.981168"
+    },
+    {
+      "english": "I forgot my password, again.",
+      "slovenian": "Spet sem pozabil geslo.",
+      "transliteration": "Spet sem pozabil geslo.",
+      "category": "Technology",
+      "generated_at": "2026-12-19T01:00:40.981183"
+    },
+    {
+      "english": "Do you want backups automatically enabled?",
+      "slovenian": "Želiš samodejne varnostne kopije?",
+      "transliteration": "Želiš samodejne varnostne kopije?",
+      "category": "Technology",
+      "generated_at": "2026-12-19T01:00:40.981184"
     }
   ],
-  "last_updated": "2026-12-18T16:03:39.862069"
+  "last_updated": "2026-12-19T01:00:40.981185"
 }
