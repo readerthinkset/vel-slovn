@@ -26032,7 +26032,28 @@
       "transliteration": "Mo-ya ses-tra mi na-pi-še, tu-di ko po-spra-vlja.",
       "category": "Family Terms",
       "generated_at": "2026-12-20T08:53:19.974451"
+    },
+    {
+      "english": "Is there a bus stop nearby?",
+      "slovenian": "Je avtobusna postaja blizu?",
+      "transliteration": "Je avtobusna postaja blizu?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-20T15:32:53.206552"
+    },
+    {
+      "english": "I’d like a coffee, please.",
+      "slovenian": "Vzeli bi kavo, prosim.",
+      "transliteration": "Vzeli bi kavo, prosim.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-20T15:32:53.206563"
+    },
+    {
+      "english": "What time does it open?",
+      "slovenian": "Ob kateri uri odpre?",
+      "transliteration": "Ob kateri uri odpre?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-20T15:32:53.206565"
     }
   ],
-  "last_updated": "2026-12-20T08:53:19.974453"
+  "last_updated": "2026-12-20T15:32:53.206567"
 }
