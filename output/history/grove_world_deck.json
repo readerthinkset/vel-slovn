@@ -1,6 +1,5 @@
 {
   "deck": [
-    "jungle",
     "islands",
     "aurora",
     "savanna",
@@ -21,7 +20,8 @@
   ],
   "recent": [
     "meadow",
-    "sunset"
+    "sunset",
+    "jungle"
   ],
-  "updated": "2026-12-19T15:21:28.080049"
+  "updated": "2026-12-20T00:26:29.696376"
 }
