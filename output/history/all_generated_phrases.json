@@ -26095,7 +26095,28 @@
       "transliteration": "Jej počasi, uživaj v vsakem grižljaju.",
       "category": "Health",
       "generated_at": "2026-12-21T09:54:43.653895"
+    },
+    {
+      "english": "Let's hurry, we’re running late.",
+      "slovenian": "Hitejmo, zamujamo.",
+      "transliteration": "Hitejmo, zamujamo.",
+      "category": "Time",
+      "generated_at": "2026-12-21T19:40:33.271798"
+    },
+    {
+      "english": "We have a few minutes left.",
+      "slovenian": "Še nekaj minut imamo časa.",
+      "transliteration": "Še nekaj minut imamo časa.",
+      "category": "Time",
+      "generated_at": "2026-12-21T19:40:33.271813"
+    },
+    {
+      "english": "Wait a moment, please, just one second.",
+      "slovenian": "Počakaj trenutek, prosim, samo sekundo.",
+      "transliteration": "Počakaj trenutek, prosim, samo sekundo.",
+      "category": "Time",
+      "generated_at": "2026-12-21T19:40:33.271815"
     }
   ],
-  "last_updated": "2026-12-21T09:54:43.653897"
+  "last_updated": "2026-12-21T19:40:33.271816"
 }
