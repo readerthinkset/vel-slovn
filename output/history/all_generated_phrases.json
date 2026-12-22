@@ -26158,7 +26158,28 @@
       "transliteration": "Tudi grom daleč ropota nocoj.",
       "category": "Weather",
       "generated_at": "2026-12-22T09:42:21.337309"
+    },
+    {
+      "english": "Settle your feet, breathe normally.",
+      "slovenian": "Utopi stopala, dihaj normalno.",
+      "transliteration": "U-topi sto-pa-la, dih-aj nor-mal-no.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T18:12:02.249039"
+    },
+    {
+      "english": "Relax your shoulders, stay upright.",
+      "slovenian": "Sprosti ramena, ostani vzravnan.",
+      "transliteration": "Spro-sti ra-me-na, osta-ni vzrav-nan.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T18:12:02.249056"
+    },
+    {
+      "english": "Feel your balance, don’t rush.",
+      "slovenian": "Občuti ravnotežje, ne hiti.",
+      "transliteration": "Ob-chu-ti ra-vno-tež-je, ne hi-ti.",
+      "category": "Balance",
+      "generated_at": "2026-12-22T18:12:02.249058"
     }
   ],
-  "last_updated": "2026-12-22T09:42:21.337312"
+  "last_updated": "2026-12-22T18:12:02.249060"
 }
