@@ -26116,7 +26116,28 @@
       "transliteration": "Počakaj trenutek, prosim, samo sekundo.",
       "category": "Time",
       "generated_at": "2026-12-21T19:40:33.271815"
+    },
+    {
+      "english": "This soup tastes even better tomorrow.",
+      "slovenian": "Ta juha jutri okusi še bolje.",
+      "transliteration": "Ta yuha yutri okuši še bolše",
+      "category": "Food",
+      "generated_at": "2026-12-22T03:00:37.164592"
+    },
+    {
+      "english": "I’m craving something warm and comforting.",
+      "slovenian": "Ravno si želim nekaj toplega.",
+      "transliteration": "Ravno si želim nekaj topləga",
+      "category": "Food",
+      "generated_at": "2026-12-22T03:00:37.164610"
+    },
+    {
+      "english": "The bread is still warm, somehow.",
+      "slovenian": "Kruh je še vedno topel.",
+      "transliteration": "Kruh je še vedno topel",
+      "category": "Food",
+      "generated_at": "2026-12-22T03:00:37.164613"
     }
   ],
-  "last_updated": "2026-12-21T19:40:33.271816"
+  "last_updated": "2026-12-22T03:00:37.164616"
 }
