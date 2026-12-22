@@ -26137,7 +26137,28 @@
       "transliteration": "Kruh je še vedno topel",
       "category": "Food",
       "generated_at": "2026-12-22T03:00:37.164613"
+    },
+    {
+      "english": "The sun is shining again today.",
+      "slovenian": "Danes spet sije sonce.",
+      "transliteration": "Danes spet sije sonce.",
+      "category": "Weather",
+      "generated_at": "2026-12-22T09:42:21.337293"
+    },
+    {
+      "english": "The sky is cloudy, but calm.",
+      "slovenian": "Nebe je oblačno, a mirno.",
+      "transliteration": "Nebe je oblacno, a mirno.",
+      "category": "Weather",
+      "generated_at": "2026-12-22T09:42:21.337307"
+    },
+    {
+      "english": "Thunder rumbles far away tonight.",
+      "slovenian": "Tudi grom daleč ropota nocoj.",
+      "transliteration": "Tudi grom daleč ropota nocoj.",
+      "category": "Weather",
+      "generated_at": "2026-12-22T09:42:21.337309"
     }
   ],
-  "last_updated": "2026-12-22T03:00:37.164616"
+  "last_updated": "2026-12-22T09:42:21.337312"
 }
