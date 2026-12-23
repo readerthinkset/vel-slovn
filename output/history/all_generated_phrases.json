@@ -26221,7 +26221,28 @@
       "transliteration": "Vzemiva si čas, vse bomo uredili.",
       "category": "Kindness",
       "generated_at": "2026-12-23T09:34:09.902586"
+    },
+    {
+      "english": "I’m grateful, this means a lot to me.",
+      "slovenian": "Hvaležen sem, to mi veliko pomeni.",
+      "transliteration": "Hvaležen sem, to mi veliko pomeni.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T17:00:45.013848"
+    },
+    {
+      "english": "Your help came at the right time.",
+      "slovenian": "Tvoja pomoč je prišla ob pravem času.",
+      "transliteration": "Tvoja pomoč je prišla ob pravem času.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T17:00:45.013867"
+    },
+    {
+      "english": "I really needed this today, thank you.",
+      "slovenian": "Res sem to potreboval danes, hvala.",
+      "transliteration": "Res sem to potreboval danes, hvala.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T17:00:45.013869"
     }
   ],
-  "last_updated": "2026-12-23T09:34:09.902588"
+  "last_updated": "2026-12-23T17:00:45.013871"
 }
