@@ -26263,7 +26263,28 @@
       "transliteration": "Začni majhno, in ohrani ritem.",
       "category": "Growth",
       "generated_at": "2026-12-24T02:13:31.617749"
+    },
+    {
+      "english": "Where is the nearest bus stop?",
+      "slovenian": "Kje je najbližja avtobusna postaja?",
+      "transliteration": "Kje je najblizja avtobusna postaja?",
+      "category": "Travel",
+      "generated_at": "2026-12-24T09:38:59.894424"
+    },
+    {
+      "english": "Is there a pharmacy open today?",
+      "slovenian": "Ali je danes odprta lekarna?",
+      "transliteration": "Ali je danes odprta lekarna?",
+      "category": "Travel",
+      "generated_at": "2026-12-24T09:38:59.894439"
+    },
+    {
+      "english": "How do I pay for parking here?",
+      "slovenian": "Kako plačam parkiranje tukaj?",
+      "transliteration": "Kako placam parkiranje tukaj?",
+      "category": "Travel",
+      "generated_at": "2026-12-24T09:38:59.894441"
     }
   ],
-  "last_updated": "2026-12-24T02:13:31.617751"
+  "last_updated": "2026-12-24T09:38:59.894443"
 }
