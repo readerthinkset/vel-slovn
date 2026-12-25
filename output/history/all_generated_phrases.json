@@ -26326,7 +26326,28 @@
       "transliteration": "Zmoreva se pogovarjati o vsem.",
       "category": "Friendship",
       "generated_at": "2026-12-25T02:09:09.642939"
+    },
+    {
+      "english": "I have one question, please.",
+      "slovenian": "Imam eno vprašanje, prosim.",
+      "transliteration": "Im-am e-no vprashan-ye, pro-sim",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T09:41:53.531477"
+    },
+    {
+      "english": "I need two cups of coffee.",
+      "slovenian": "Potrebujem dve skodelici kave.",
+      "transliteration": "Po-tre-bu-jem dve sko-de-li-tsi ka-ve",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T09:41:53.531495"
+    },
+    {
+      "english": "We have three extra minutes.",
+      "slovenian": "Imamo še tri minute.",
+      "transliteration": "I-ma-mo shche tri mi-nu-te",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T09:41:53.531496"
     }
   ],
-  "last_updated": "2026-12-25T02:09:09.642941"
+  "last_updated": "2026-12-25T09:41:53.531498"
 }
