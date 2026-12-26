@@ -26389,7 +26389,28 @@
       "transliteration": "Tudi temni dnevi, bodo sčasoma minili.",
       "category": "Hope",
       "generated_at": "2026-12-26T02:01:55.561843"
+    },
+    {
+      "english": "How much is this item, please?",
+      "slovenian": "Koliko stane ta izdelek, prosim?",
+      "transliteration": "Kóliko stane ta izdelek, prosim?",
+      "category": "Shopping",
+      "generated_at": "2026-12-26T09:15:43.395565"
+    },
+    {
+      "english": "Do you have it in blue?",
+      "slovenian": "Imate to v modri barvi?",
+      "transliteration": "Imate to v modri barvi?",
+      "category": "Shopping",
+      "generated_at": "2026-12-26T09:15:43.395578"
+    },
+    {
+      "english": "Can I check the material, please?",
+      "slovenian": "Lahko preverim material, prosim?",
+      "transliteration": "Lahko preverim material, prosim?",
+      "category": "Shopping",
+      "generated_at": "2026-12-26T09:15:43.395580"
     }
   ],
-  "last_updated": "2026-12-26T02:01:55.561846"
+  "last_updated": "2026-12-26T09:15:43.395582"
 }
