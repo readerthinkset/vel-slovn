@@ -26431,7 +26431,28 @@
       "transliteration": "Naj te eno vprašanje vodi naprej.",
       "category": "Creativity",
       "generated_at": "2026-12-26T16:00:27.523672"
+    },
+    {
+      "english": "I hear you, and I’m sorry.",
+      "slovenian": "Slišim te, in mi je žal.",
+      "transliteration": "Slišim te, in mi je žal.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-27T01:10:47.955074"
+    },
+    {
+      "english": "Please forgive me, I acted too fast.",
+      "slovenian": "Prosim, odpusti mi, prehitro sem reagiral.",
+      "transliteration": "Prosim, odpusti mi, prehitro sem reagiral.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-27T01:10:47.955088"
+    },
+    {
+      "english": "I was unfair, and I own it.",
+      "slovenian": "Bil sem nepravičen, in prevzemam krivdo.",
+      "transliteration": "Bil sem nepravičen, in prevzemam krivdo.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-27T01:10:47.955090"
     }
   ],
-  "last_updated": "2026-12-26T16:00:27.523674"
+  "last_updated": "2026-12-27T01:10:47.955091"
 }
