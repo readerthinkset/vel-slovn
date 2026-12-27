@@ -26473,7 +26473,28 @@
       "transliteration": "O-sa me je pi-či-la.",
       "category": "Emergency",
       "generated_at": "2026-12-27T09:39:57.710090"
+    },
+    {
+      "english": "Keep going, you're learning for real.",
+      "slovenian": "Nadaljuj, res se učiš.",
+      "transliteration": "Nadaljuj, res se učiš.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T16:47:21.182020"
+    },
+    {
+      "english": "Good job, you understood that.",
+      "slovenian": "Bravo, to si razumela.",
+      "transliteration": "Bravo, to si razumela.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T16:47:21.182031"
+    },
+    {
+      "english": "Take a breath, then start speaking.",
+      "slovenian": "Vdihni, potem začni govoriti.",
+      "transliteration": "Vdihni, potem začni govoriti.",
+      "category": "Strength",
+      "generated_at": "2026-12-27T16:47:21.182033"
     }
   ],
-  "last_updated": "2026-12-27T09:39:57.710092"
+  "last_updated": "2026-12-27T16:47:21.182035"
 }
