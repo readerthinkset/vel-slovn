@@ -26515,7 +26515,28 @@
       "transliteration": "Rada poslušam, kako je bil tvoj dan.",
       "category": "Relationships",
       "generated_at": "2026-12-28T01:56:52.161835"
+    },
+    {
+      "english": "I touched my cheek, softly.",
+      "slovenian": "Dotaknil sem se lica, nežno.",
+      "transliteration": "Dotaknil sem se lica, nežno",
+      "category": "Body Parts",
+      "generated_at": "2026-12-28T10:37:34.336981"
+    },
+    {
+      "english": "He scratched his scalp, distractedly.",
+      "slovenian": "Pograbil si je lasišče, zamišljeno.",
+      "transliteration": "Pograbil si je lasišče, zamišljeno",
+      "category": "Body Parts",
+      "generated_at": "2026-12-28T10:37:34.336994"
+    },
+    {
+      "english": "Her eyes watered, suddenly.",
+      "slovenian": "Solzile so ji oči, nenadoma.",
+      "transliteration": "Solzile so ji oči, nenadoma",
+      "category": "Body Parts",
+      "generated_at": "2026-12-28T10:37:34.336996"
     }
   ],
-  "last_updated": "2026-12-28T01:56:52.161837"
+  "last_updated": "2026-12-28T10:37:34.336998"
 }
