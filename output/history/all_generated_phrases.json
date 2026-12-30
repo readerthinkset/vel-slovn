@@ -26662,7 +26662,28 @@
       "transliteration": "Pravkar sem počistil predpomnilnik aplikacije.",
       "category": "Technology",
       "generated_at": "2026-12-30T10:06:45.220671"
+    },
+    {
+      "english": "Wash your hands, stay protected.",
+      "slovenian": "Umij si roke, bodi zaščiten.",
+      "transliteration": "U-mi si ro-ke, bo-di za-šči-ten.",
+      "category": "Health",
+      "generated_at": "2026-12-30T17:27:53.503857"
+    },
+    {
+      "english": "Sit up straight, breathe comfortably.",
+      "slovenian": "Sedi vzravnano, dihaj udobno.",
+      "transliteration": "Se-di vzra-}ja-no, dih-aj u-do-bno.",
+      "category": "Health",
+      "generated_at": "2026-12-30T17:27:53.503868"
+    },
+    {
+      "english": "Take small steps, keep moving today.",
+      "slovenian": "Naredi majhne korake, danes se premikaj.",
+      "transliteration": "Na-re-di ma-jhne ko-ra-ke, da-nes se pre-mi-kaj.",
+      "category": "Health",
+      "generated_at": "2026-12-30T17:27:53.503870"
     }
   ],
-  "last_updated": "2026-12-30T10:06:45.220673"
+  "last_updated": "2026-12-30T17:27:53.503873"
 }
