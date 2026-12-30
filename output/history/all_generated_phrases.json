@@ -26641,7 +26641,28 @@
       "transliteration": "Spusti, in pojdi naprej.",
       "category": "Positive Life",
       "generated_at": "2026-12-30T02:24:35.240017"
+    },
+    {
+      "english": "Your phone shows a low-battery warning.",
+      "slovenian": "Tvoj telefon prikaže opozorilo o nizki bateriji.",
+      "transliteration": "Tvoj telefon prikaže opozorilo o nizki bateriji.",
+      "category": "Technology",
+      "generated_at": "2026-12-30T10:06:45.220656"
+    },
+    {
+      "english": "Please enable Bluetooth, so we can pair.",
+      "slovenian": "Prosim vklopi Bluetooth, da se seznaniva.",
+      "transliteration": "Prosim vklopi Bluetooth, da se seznaniva.",
+      "category": "Technology",
+      "generated_at": "2026-12-30T10:06:45.220669"
+    },
+    {
+      "english": "I just cleared the app cache.",
+      "slovenian": "Pravkar sem počistil predpomnilnik aplikacije.",
+      "transliteration": "Pravkar sem počistil predpomnilnik aplikacije.",
+      "category": "Technology",
+      "generated_at": "2026-12-30T10:06:45.220671"
     }
   ],
-  "last_updated": "2026-12-30T02:24:35.240019"
+  "last_updated": "2026-12-30T10:06:45.220673"
 }
