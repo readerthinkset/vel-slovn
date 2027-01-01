@@ -26767,7 +26767,28 @@
       "transliteration": "Pustim ven srečen vzdih.",
       "category": "Joy",
       "generated_at": "2027-01-01T02:24:52.821035"
+    },
+    {
+      "english": "Let’s browse the craft stalls together.",
+      "slovenian": "Pojdiva skupaj med stojnice obrti.",
+      "transliteration": "Pojdiva skupaj med stojnice obrti.",
+      "category": "Culture",
+      "generated_at": "2027-01-01T10:29:36.109427"
+    },
+    {
+      "english": "Try a slice, it’s still warm.",
+      "slovenian": "Poskusi rezino, še je topla.",
+      "transliteration": "Poskusi rezino, še je topla.",
+      "category": "Culture",
+      "generated_at": "2027-01-01T10:29:36.109444"
+    },
+    {
+      "english": "Smell the bread as it bakes.",
+      "slovenian": "Diši po kruhu, ko se peče.",
+      "transliteration": "Diši po kruhu, ko se peče.",
+      "category": "Culture",
+      "generated_at": "2027-01-01T10:29:36.109446"
     }
   ],
-  "last_updated": "2027-01-01T02:24:52.821037"
+  "last_updated": "2027-01-01T10:29:36.109448"
 }
