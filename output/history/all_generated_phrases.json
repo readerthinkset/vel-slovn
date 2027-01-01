@@ -26788,7 +26788,28 @@
       "transliteration": "Diši po kruhu, ko se peče.",
       "category": "Culture",
       "generated_at": "2027-01-01T10:29:36.109446"
+    },
+    {
+      "english": "This hat fits my head perfectly.",
+      "slovenian": "Ta klobuk mi popolno sede.",
+      "transliteration": "Ta klobuk mi popolno sede.",
+      "category": "Clothes",
+      "generated_at": "2027-01-01T17:55:21.554931"
+    },
+    {
+      "english": "These jeans look great on you.",
+      "slovenian": "Ti jeansi ti res lepo pristajajo.",
+      "transliteration": "Ti jeansi ti res lepo pristajajo.",
+      "category": "Clothes",
+      "generated_at": "2027-01-01T17:55:21.554942"
+    },
+    {
+      "english": "I love this hoodie, it feels warm.",
+      "slovenian": "Všeč mi je ta hoodie, prijetno je topel.",
+      "transliteration": "Všeč mi je ta hoodie, prijetno je topel.",
+      "category": "Clothes",
+      "generated_at": "2027-01-01T17:55:21.554945"
     }
   ],
-  "last_updated": "2027-01-01T10:29:36.109448"
+  "last_updated": "2027-01-01T17:55:21.554947"
 }
