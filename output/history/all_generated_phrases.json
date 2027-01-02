@@ -26830,7 +26830,28 @@
       "transliteration": "Oblaki se zgostijo, svetloba potemni.",
       "category": "Weather",
       "generated_at": "2027-01-02T02:25:32.971229"
+    },
+    {
+      "english": "You’re welcome, I’m glad I helped.",
+      "slovenian": "Ni za kaj, vesel sem, da sem pomagal.",
+      "transliteration": "Ni za kaj, vesel sem, da sem pomagal.",
+      "category": "Kindness",
+      "generated_at": "2027-01-02T09:45:28.338723"
+    },
+    {
+      "english": "Thanks for telling me, I appreciate it.",
+      "slovenian": "Hvala, ker si mi povedal, cenim to.",
+      "transliteration": "Hvala, ker si mi povedal, cenim to.",
+      "category": "Kindness",
+      "generated_at": "2027-01-02T09:45:28.338737"
+    },
+    {
+      "english": "I’ll wait, take your time.",
+      "slovenian": "Bom počakal, vzemi si čas.",
+      "transliteration": "Bom počakal, vzemì si čas.",
+      "category": "Kindness",
+      "generated_at": "2027-01-02T09:45:28.338738"
     }
   ],
-  "last_updated": "2027-01-02T02:25:32.971232"
+  "last_updated": "2027-01-02T09:45:28.338739"
 }
