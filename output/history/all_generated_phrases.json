@@ -26851,7 +26851,28 @@
       "transliteration": "Bom počakal, vzemì si čas.",
       "category": "Kindness",
       "generated_at": "2027-01-02T09:45:28.338738"
+    },
+    {
+      "english": "Hold on, and keep going softly.",
+      "slovenian": "Drži se, in naprej, nežno.",
+      "transliteration": "Drži se, in naprej, nežno",
+      "category": "Patience",
+      "generated_at": "2027-01-02T16:45:57.246082"
+    },
+    {
+      "english": "Give it a moment, then respond.",
+      "slovenian": "Daj si trenutek, potem odgovori.",
+      "transliteration": "Daj si trenutek, potem odgovori",
+      "category": "Patience",
+      "generated_at": "2027-01-02T16:45:57.246096"
+    },
+    {
+      "english": "Stay patient, small progress still matters.",
+      "slovenian": "Ostani potrpežljiv, majhen napredek šteje.",
+      "transliteration": "Ostani potrpežljiv, majhen napredek šteje",
+      "category": "Patience",
+      "generated_at": "2027-01-02T16:45:57.246098"
     }
   ],
-  "last_updated": "2027-01-02T09:45:28.338739"
+  "last_updated": "2027-01-02T16:45:57.246099"
 }
