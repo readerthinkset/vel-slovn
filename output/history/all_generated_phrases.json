@@ -26809,7 +26809,28 @@
       "transliteration": "Všeč mi je ta hoodie, prijetno je topel.",
       "category": "Clothes",
       "generated_at": "2027-01-01T17:55:21.554945"
+    },
+    {
+      "english": "The air turns chilly, suddenly.",
+      "slovenian": "Zrak kar naenkrat postane mrzel.",
+      "transliteration": "Zrak kar naenkrat postane mrzel.",
+      "category": "Weather",
+      "generated_at": "2027-01-02T02:25:32.971217"
+    },
+    {
+      "english": "Misty weather hangs around all morning.",
+      "slovenian": "Megla se zadržuje čez ves dopoldan.",
+      "transliteration": "Megla se zadržuje čez ves dopoldan.",
+      "category": "Weather",
+      "generated_at": "2027-01-02T02:25:32.971227"
+    },
+    {
+      "english": "Clouds thicken, and the light dims.",
+      "slovenian": "Oblaki se zgostijo, svetloba potemni.",
+      "transliteration": "Oblaki se zgostijo, svetloba potemni.",
+      "category": "Weather",
+      "generated_at": "2027-01-02T02:25:32.971229"
     }
   ],
-  "last_updated": "2027-01-01T17:55:21.554947"
+  "last_updated": "2027-01-02T02:25:32.971232"
 }
